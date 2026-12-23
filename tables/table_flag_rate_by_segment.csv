@@ -1,0 +1,9 @@
+segment_name,n,flagged_segmented,flagged_population_wide,rate_segmented_pct,rate_population_wide_pct
+S0: Wage-dominant (mid income),233317,4667.0,2549.0,2.0,1.1
+S1: Pension/retirement (low income),17834,357.0,,2.0,0.5
+S2: Business-dominant (mid income),18650,373.0,783.0,2.0,4.2
+S3: Investment-income (low income),18758,376.0,1440.0,2.0,7.7
+S4: Other-income (mid income),5402,109.0,205.0,2.0,3.8
+S5: Rental-property (low income),9266,186.0,643.0,2.0,6.9
+S6: Trust/partnership (mid income),14440,289.0,725.0,2.0,5.0
+S7: No/minimal reported income,4223,85.0,,2.0,

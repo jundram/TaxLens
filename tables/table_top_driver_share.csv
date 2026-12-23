@@ -1,0 +1,85 @@
+segment,n_flagged,top_driver,n_records,share_pct
+S0: Wage-dominant (mid income),4667,log_Gross_rent_amt,1203,25.8
+S0: Wage-dominant (mid income),4667,log_Spr_Othr_Contr,605,13.0
+S0: Wage-dominant (mid income),4667,investment_deduction_ratio,593,12.7
+S0: Wage-dominant (mid income),4667,log_Tot_CY_CG_amt,591,12.7
+S0: Wage-dominant (mid income),4667,payg_instalment_ratio,222,4.8
+S0: Wage-dominant (mid income),4667,log_Other_foreign_inc_amt,219,4.7
+S0: Wage-dominant (mid income),4667,log_Other_Ded_amt,149,3.2
+S0: Wage-dominant (mid income),4667,gift_to_income_ratio,149,3.2
+S0: Wage-dominant (mid income),4667,log_Net_CG_amt,147,3.1
+S0: Wage-dominant (mid income),4667,log_Unfranked_Div_amt,143,3.1
+S0: Wage-dominant (mid income),4667,log_WRE_self_amt,135,2.9
+S0: Wage-dominant (mid income),4667,log_Cr_PAYG_ITI_amt,81,1.7
+S0: Wage-dominant (mid income),4667,log_ETP_txbl_amt,67,1.4
+S0: Wage-dominant (mid income),4667,personal_super_ratio,60,1.3
+S0: Wage-dominant (mid income),4667,tax_affairs_cost_ratio,56,1.2
+S0: Wage-dominant (mid income),4667,deduction_to_income_ratio,47,1.0
+S0: Wage-dominant (mid income),4667,business_expense_ratio,35,0.7
+S0: Wage-dominant (mid income),4667,log_Frk_Div_amt,30,0.6
+S0: Wage-dominant (mid income),4667,log_Asbl_forgn_source_incm_amt,25,0.5
+S0: Wage-dominant (mid income),4667,log_Div_Ded_amt,22,0.5
+S0: Wage-dominant (mid income),4667,log_TFN_amts_wheld_gr_intst_amt,20,0.4
+S0: Wage-dominant (mid income),4667,log_Spr_Prsnl_Contr,15,0.3
+S0: Wage-dominant (mid income),4667,log_Net_NPP_BI_amt,12,0.3
+S0: Wage-dominant (mid income),4667,other features (each < 10 records),41,0.9
+S1: Pension/retirement (low income),357,log_Gross_rent_amt,158,44.3
+S1: Pension/retirement (low income),357,investment_deduction_ratio,51,14.3
+S1: Pension/retirement (low income),357,log_Cr_PAYG_ITI_amt,22,6.2
+S1: Pension/retirement (low income),357,log_WRE_self_amt,19,5.3
+S1: Pension/retirement (low income),357,log_Net_CG_amt,17,4.8
+S1: Pension/retirement (low income),357,log_Rent_int_ded_amt,11,3.1
+S1: Pension/retirement (low income),357,log_Rptbl_Empr_spr_cont_amt,10,2.8
+S1: Pension/retirement (low income),357,other features (each < 10 records),69,19.3
+S2: Business-dominant (mid income),373,log_Gross_rent_amt,83,22.3
+S2: Business-dominant (mid income),373,log_Rep_frng_ben_amt,77,20.6
+S2: Business-dominant (mid income),373,log_Frk_Div_amt,50,13.4
+S2: Business-dominant (mid income),373,log_Tot_CY_CG_amt,29,7.8
+S2: Business-dominant (mid income),373,gift_to_income_ratio,20,5.4
+S2: Business-dominant (mid income),373,log_Net_CG_amt,18,4.8
+S2: Business-dominant (mid income),373,tax_affairs_cost_ratio,16,4.3
+S2: Business-dominant (mid income),373,investment_deduction_ratio,15,4.0
+S2: Business-dominant (mid income),373,log_Asbl_forgn_source_incm_amt,12,3.2
+S2: Business-dominant (mid income),373,log_Spr_Othr_Contr,10,2.7
+S2: Business-dominant (mid income),373,other features (each < 10 records),43,11.5
+S3: Investment-income (low income),376,log_Alow_ben_amt,56,14.9
+S3: Investment-income (low income),376,log_Rptbl_Empr_spr_cont_amt,55,14.6
+S3: Investment-income (low income),376,log_Spr_Othr_Contr,40,10.6
+S3: Investment-income (low income),376,log_Total_NPP_BI_amt,35,9.3
+S3: Investment-income (low income),376,log_Gross_rent_amt,31,8.2
+S3: Investment-income (low income),376,log_TFN_amts_wheld_gr_intst_amt,25,6.6
+S3: Investment-income (low income),376,investment_deduction_ratio,23,6.1
+S3: Investment-income (low income),376,log_Rep_frng_ben_amt,20,5.3
+S3: Investment-income (low income),376,log_Rent_int_ded_amt,15,4.0
+S3: Investment-income (low income),376,business_expense_ratio,10,2.7
+S3: Investment-income (low income),376,log_WRE_uniform_amt,10,2.7
+S3: Investment-income (low income),376,other features (each < 10 records),56,14.9
+S4: Other-income (mid income),109,log_Gross_rent_amt,31,28.4
+S4: Other-income (mid income),109,log_Tot_CY_CG_amt,23,21.1
+S4: Other-income (mid income),109,other features (each < 10 records),55,50.5
+S5: Rental-property (low income),186,investment_deduction_ratio,22,11.8
+S5: Rental-property (low income),186,log_Tot_CY_CG_amt,18,9.7
+S5: Rental-property (low income),186,log_Rep_frng_ben_amt,14,7.5
+S5: Rental-property (low income),186,tax_affairs_cost_ratio,13,7.0
+S5: Rental-property (low income),186,log_Div_Ded_amt,12,6.5
+S5: Rental-property (low income),186,log_Spr_Othr_Contr,11,5.9
+S5: Rental-property (low income),186,log_Alow_ben_amt,11,5.9
+S5: Rental-property (low income),186,log_Asbl_forgn_source_incm_amt,11,5.9
+S5: Rental-property (low income),186,log_Rptbl_Empr_spr_cont_amt,10,5.4
+S5: Rental-property (low income),186,other features (each < 10 records),64,34.4
+S6: Trust/partnership (mid income),289,investment_deduction_ratio,30,10.4
+S6: Trust/partnership (mid income),289,log_Rptbl_Empr_spr_cont_amt,29,10.0
+S6: Trust/partnership (mid income),289,log_Tot_CY_CG_amt,27,9.3
+S6: Trust/partnership (mid income),289,log_Rep_frng_ben_amt,22,7.6
+S6: Trust/partnership (mid income),289,log_TFN_amts_wheld_gr_intst_amt,20,6.9
+S6: Trust/partnership (mid income),289,log_Total_NPP_BI_amt,19,6.6
+S6: Trust/partnership (mid income),289,log_Spr_Othr_Contr,14,4.8
+S6: Trust/partnership (mid income),289,tax_affairs_cost_ratio,12,4.2
+S6: Trust/partnership (mid income),289,personal_super_ratio,11,3.8
+S6: Trust/partnership (mid income),289,log_Alow_ben_amt,11,3.8
+S6: Trust/partnership (mid income),289,log_WRE_car_amt,10,3.5
+S6: Trust/partnership (mid income),289,other features (each < 10 records),84,29.1
+S7: No/minimal reported income,85,payg_instalment_ratio,31,36.5
+S7: No/minimal reported income,85,tax_affairs_cost_ratio,25,29.4
+S7: No/minimal reported income,85,deduction_to_income_ratio,12,14.1
+S7: No/minimal reported income,85,other features (each < 10 records),17,20.0

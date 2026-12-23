@@ -1,0 +1,30 @@
+# --- Confidential ATO data (Deed of Confidentiality): never commit the sample file or anything at record level ---
+data/
+local_only/
+*sample_file*
+*password*
+*taxpayer_scores*
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.pkl
+*.joblib
+*.npy
+*.npz
+*.zip
+# Only the aggregate tables may be committed as CSV
+*.csv
+!tables/table_*.csv
+run_log.txt
+*stdout*.txt
+
+# --- Test outputs from the synthetic data ---
+outputs_synthetic/
+
+# --- Local build / cache ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
